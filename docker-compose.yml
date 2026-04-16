@@ -1,0 +1,40 @@
+version: '3.8'
+services:
+  web_a:
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - ./site-a:/var/www/html
+    depends_on:
+      - db_a
+
+  db_a:
+    image: mariadb:10.5
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: opencart_a
+    volumes:
+      - db_data_a:/var/lib/mysql
+
+  web_b:
+    build: .
+    ports:
+      - "8081:80"
+    volumes:
+      - ./site-b:/var/www/html
+    depends_on:
+      - db_b
+    command: bash -c "docker-php-ext-install mysqli && apache2-foreground"
+
+  db_b:
+    image: mariadb:10.5
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_DATABASE: opencart_b
+    volumes:
+      - db_data_b:/var/lib/mysql
+
+volumes:
+  db_data_a:
+  db_data_b:
