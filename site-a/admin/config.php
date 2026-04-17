@@ -1,11 +1,11 @@
 <?php
 // HTTP
-define('HTTP_SERVER', 'http://localhost:8080/admin/');
-define('HTTP_CATALOG', 'http://localhost:8080/');
+define('HTTP_SERVER', 'https://8037-31-144-225-14.ngrok-free.app/admin/');
+define('HTTP_CATALOG', 'https://8037-31-144-225-14.ngrok-free.app/');
 
 // HTTPS
-define('HTTPS_SERVER', 'http://localhost:8080/admin/');
-define('HTTPS_CATALOG', 'http://localhost:8080/');
+define('HTTPS_SERVER', 'https://8037-31-144-225-14.ngrok-free.app/admin/');
+define('HTTPS_CATALOG', 'https://8037-31-144-225-14.ngrok-free.app/');
 
 // DIR
 define('DIR_APPLICATION', '/var/www/html/admin/');

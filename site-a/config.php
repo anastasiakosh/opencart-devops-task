@@ -1,9 +1,9 @@
 <?php
 // HTTP
-define('HTTP_SERVER', 'http://localhost:8080/');
+define('HTTP_SERVER', 'https://8037-31-144-225-14.ngrok-free.app/');
 
 // HTTPS
-define('HTTPS_SERVER', 'http://localhost:8080/');
+define('HTTPS_SERVER', 'https://8037-31-144-225-14.ngrok-free.app/');
 
 // DIR
 define('DIR_APPLICATION', '/var/www/html/catalog/');
